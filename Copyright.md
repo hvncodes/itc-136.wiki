@@ -1,3 +1,3 @@
-# Copyright for the ITC-136: Explanation of X
+# Copyright for the ITC-136: Explanation of The MIT License (MIT)
 
-Welcome to the first page of the itc-136 wiki!
+A simple and permissive license that allows others to copy your project and do almost anything with it, including putting it into a closed sourced environment or commercial and for-profit use. One restriction this license requires is the inclusion of a copy of the MIT License terms and the copyright notice. The author is not liable.
