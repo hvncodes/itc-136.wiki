@@ -6,14 +6,23 @@
 
 
 `[Desktop Entry]`
+
 `Version=5.0`
+
 `Name=NameGoesHere`
+
 `Comment=CommentGoesHere`
+
 `Exec=/usr/bin/gnome-terminal -e "bash -c '/usr/local/bin/stats; bash'"`
+
 `Icon=/home/USER/Desktop/NAME_OF_ICON.png`
+
 `Terminal=false`
+
 `Type=Application`
+
 `Categories=Utility;Applications;`
+
 
 
 ### ls -la
@@ -51,8 +60,6 @@ git push
 git status
 
 
-## cd ~
-
-## pwd (/home/jnguyen01 ...basically this is what ~ stands for)
-
-## cd /home/jnguyen01/Desktop (same as ~/Desktop)
+### cd ~
+### pwd (/home/jnguyen01 ...basically this is what ~ stands for)
+### cd /home/jnguyen01/Desktop (same as ~/Desktop)
