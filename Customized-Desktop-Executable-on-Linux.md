@@ -1,34 +1,24 @@
 # Thought Dump from 11/21/2018
 
-## cd Desktop
+### cd Desktop
 
-## vim stats.desktop
-
-
-### [Desktop Entry]
-
-### Version=5.0
-
-### Name=NameGoesHere
-
-### Comment=CommentGoesHere
-
-### Exec=/usr/bin/gnome-terminal -e "bash -c '/usr/local/bin/stats; bash'"
-
-### Icon=/home/USER/Desktop/NAME_OF_ICON.png
-
-### Terminal=false
-
-### Type=Application
-
-### Categories=Utility;Applications;
+### vim stats.desktop
 
 
-## ls -la
+`[Desktop Entry]`
+`Version=5.0`
+`Name=NameGoesHere`
+`Comment=CommentGoesHere`
+`Exec=/usr/bin/gnome-terminal -e "bash -c '/usr/local/bin/stats; bash'"`
+`Icon=/home/USER/Desktop/NAME_OF_ICON.png`
+`Terminal=false`
+`Type=Application`
+`Categories=Utility;Applications;`
 
-## chmod 755 stats.desktop OR chmod +x stats.desktop
 
-## ls -la
+### ls -la
+### chmod 755 stats.desktop OR chmod +x stats.desktop
+### ls -la
 
 
 sudo cp stats.sh /usr/local/bin/stats
