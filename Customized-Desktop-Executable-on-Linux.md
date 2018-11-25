@@ -1,65 +1,17 @@
-# Thought Dump from 11/21/2018
+## Files Used
+[stats.sh](https://github.com/hvncodes/itc-136/blob/master/stats.sh)
 
-### cd Desktop
+[stats.desktop](https://github.com/hvncodes/itc-136/blob/master/stats.desktop)
 
-### vim stats.desktop
+[boat-20181121.png](https://github.com/hvncodes/itc-136/blob/master/boat-20181121.png)
 
+## Desktop Executable
+1. cd into your Desktop, create a .desktop file or copy stats.desktop into your Desktop directory (~/Desktop).
 
-`[Desktop Entry]`
+This file will need to have the executable permission so use the command: `chmod +x filename` **OR** `chmod 755 filename`, so stats.desktop can show up on your Ubuntu desktop.
 
-`Version=5.0`
+2. Download or copy the appropriate image file into the appropriate location for your Desktop Executable, in this case it is boat-20181121.png into your Desktop directory.
 
-`Name=NameGoesHere`
+3. Finally, cd into the location of where the executable script should be, in this case, `/usr/local/bin/stats` and copy stats.sh into that directory.
 
-`Comment=CommentGoesHere`
-
-`Exec=/usr/bin/gnome-terminal -e "bash -c '/usr/local/bin/stats; bash'"`
-
-`Icon=/home/USER/Desktop/NAME_OF_ICON.png`
-
-`Terminal=false`
-
-`Type=Application`
-
-`Categories=Utility;Applications;`
-
-
-
-### ls -la
-### chmod 755 stats.desktop OR chmod +x stats.desktop
-### ls -la
-
-
-sudo cp stats.sh /usr/local/bin/stats
-
-cd into our local github dir and copy stats.sh into /usr/local/bin/stats
-
-
-## sudo chmod +x /usr/local/bin/stats to get past past permission denial
-
-## add the execute permission for /usr/local/bin/stats, this will show the desktop icon with the image
-
-
-
-ls (currently in ~/Desktop)
-
-cp stats.desktop ~/itc-136
-
-cd ~/itc-136
-
-ls
-
-git status
-
-git add .
-
-git commit -m "upload stats.desktop to github"
-
-git push
-
-git status
-
-
-### cd ~
-### pwd (/home/jnguyen01 ...basically this is what ~ stands for)
-### cd /home/jnguyen01/Desktop (same as ~/Desktop)
+This script will require the executable permission to run and the location will require superuser security privileges so append `sudo` to your `chmod` command: `sudo chmod +x filename` **OR** `sudo chmod 755 filename`.
