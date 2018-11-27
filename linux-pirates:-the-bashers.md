@@ -1,12 +1,12 @@
-#File
+# File
 [whereami.sh](https://github.com/hvncodes/itc-136/blob/master/whereami.sh)
 
-#How to Use
+# How to Use
 1. Open your command line terminal
 2. Download or copy whereami.sh into your working directory
 3. Run `bash whereami.sh`
 
-#How it Works
+# How it Works
 To find the users current location, the script runs `pwd` (Path Working Directory).
 
 To find out the user's username, the script runs the `whoami` command, which simply writes the username of the owner of the current login session
